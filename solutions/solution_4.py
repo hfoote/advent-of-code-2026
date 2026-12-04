@@ -1,5 +1,3 @@
-from collections import defaultdict
-
 def parse_input(filename):
     with open(filename, 'r') as f:
         res = [line.strip() for line in f.readlines()]
